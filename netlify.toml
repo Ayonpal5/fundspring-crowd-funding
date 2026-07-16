@@ -1,5 +1,5 @@
 [build]
-  command = "npm run build"
+  command = "npm --prefix client install --include=optional && npm run build"
   publish = "client/dist"
 
 [build.environment]
